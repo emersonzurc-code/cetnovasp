@@ -1,0 +1,274 @@
+{
+  "project_name": "CET NovaSP - Companhia de Engenharia de Tráfego (FiveM GTA RP)",
+  "app_type": "institutional_site_and_dashboard",
+  "archetype": "ARCHETYPE 4: SWISS & HIGH-CONTRAST + THE PERFORMANCE PRO (Traffic Engineering Authority)",
+  "emotional_tone": "Institucional Sério, Autoritário, Tático e Cinético — A estética rigorosa da CET São Paulo transposta para o universo FiveM NovaSP com visual de sinalização viária, asfalto molhado, amarelo viário de alta visibilidade e telemetria de radar.",
+  "tech_stack": {
+    "frontend": "React 19 (JavaScript .js / .jsx), Tailwind CSS, Framer Motion, Lucide React, Recharts, Sonner, React Fast Marquee, Radix UI",
+    "backend": "FastAPI (Python), MongoDB (Motor/PyMongo), JWT Auth, Discord Webhook Integration"
+  },
+  "typography": {
+    "headline_font": "Barlow Condensed, sans-serif (heavyweight highway signage display feel, weights 700 to 900)",
+    "body_font": "Plus Jakarta Sans, Inter, or DM Sans (clear institutional legibility, weights 400, 500, 600)",
+    "mono_font": "JetBrains Mono or Roboto Mono (radar telemetry, plate numbers, ticket hashes, coordinates)",
+    "rules": {
+      "h1_hero": "text-4xl sm:text-5xl lg:text-6xl font-black uppercase tracking-tight leading-none",
+      "h2_section": "text-2xl sm:text-3xl lg:text-4xl font-extrabold uppercase tracking-tight",
+      "h3_subsection": "text-xl sm:text-2xl font-bold uppercase tracking-normal",
+      "h4_card": "text-lg sm:text-xl font-bold tracking-tight",
+      "body": "text-sm sm:text-base leading-relaxed text-slate-300",
+      "overlines_badges": "text-xs font-mono font-bold tracking-[0.2em] uppercase",
+      "plate_display": "font-mono font-black tracking-widest text-xl uppercase px-3 py-1 border-2 rounded-md"
+    }
+  },
+  "colors": {
+    "asphalt_deep_black": "#0B0F12",
+    "asphalt_surface": "#12171D",
+    "asphalt_card": "#182028",
+    "asphalt_card_hover": "#202B36",
+    "safety_yellow_primary": "#FFCC00",
+    "safety_yellow_hover": "#E5B800",
+    "safety_yellow_muted": "#FFF3B0",
+    "traffic_amber": "#FF9500",
+    "signal_green": "#00875A",
+    "infraction_red": "#E02424",
+    "hazard_black": "#000000",
+    "road_white": "#F8FAFC",
+    "border_asphalt": "rgba(255, 255, 255, 0.12)",
+    "border_yellow_glow": "rgba(255, 204, 0, 0.4)",
+    "tailwind_palette_recommendation": {
+      "primary": "#FFCC00",
+      "primary-foreground": "#0B0F12",
+      "background": "#0B0F12",
+      "foreground": "#F8FAFC",
+      "card": "#141B22",
+      "card-foreground": "#F8FAFC",
+      "muted": "#232D38",
+      "muted-foreground": "#94A3B8",
+      "border": "#283442",
+      "destructive": "#E02424"
+    }
+  },
+  "visual_enhancers": {
+    "hazard_stripes": "repeating-linear-gradient(-45deg, #FFCC00, #FFCC00 12px, #0B0F12 12px, #0B0F12 24px)",
+    "hazard_stripes_subtle": "repeating-linear-gradient(-45deg, rgba(255,204,0,0.15), rgba(255,204,0,0.15) 8px, transparent 8px, transparent 16px)",
+    "dashed_road_line": "border-b-2 border-dashed border-yellow-400/60",
+    "traffic_sign_card": "bg-[#141B22] border border-[#283442] hover:border-[#FFCC00]/60 transition-colors shadow-lg rounded-none md:rounded-sm relative overflow-hidden",
+    "radar_camera_overlay": "absolute top-3 right-3 font-mono text-[10px] text-[#FFCC00] flex items-center gap-1.5 px-2 py-0.5 bg-black/80 border border-[#FFCC00]/30 rounded",
+    "glass_header": "bg-[#0B0F12]/90 backdrop-blur-xl border-b border-[#283442]/80",
+    "no_transparent_header_rule": "HEADER MUST NEVER BE FULLY TRANSPARENT. Always use bg-[#0B0F12]/90 with backdrop-blur-md and crisp bottom border.",
+    "marquee_ticker": "react-fast-marquee with slow speed (35-45) showing live CET NovaSP radar status, blitz alerts, speed limits (Marginal NovaSP 90 km/h, Av. Central 60 km/h) and real-time fine counter."
+  },
+  "image_urls": {
+    "hero_sao_paulo_highway": {
+      "url": "https://images.unsplash.com/photo-1546169152-1795fa1483f1?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHwxfHxzYW8lMjBwYXVsbyUyMGhpZ2h3YXklMjB0cmFmZmljJTIwYWVyaWFsfGVufDB8fHx8MTc5Nzg4MTI2Mnww&ixlib=rb-4.1.0&q=85",
+      "description": "Aerial view photography of vehicles on São Paulo roadway during daytime with overpass and urban transit flow.",
+      "placement": "Hero section background with dark asphalt gradient overlay (max 50% opacity gradient), letting vehicles and highway architecture breathe."
+    },
+    "night_traffic_telemetry": {
+      "url": "https://images.unsplash.com/photo-1470160710819-b3bd5ec85c66?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA1NTZ8MHwxfHNlYXJjaHwyfHxzYW8lMjBwYXVsbyUyMGNpdHklMjB0cmFmZmljJTIwbmlnaHQlMjBsaWdodCUyMHRyYWlsfGVufDB8fHx8MTc5Nzg4MTI2N3ww&ixlib=rb-4.1.0&q=85",
+      "description": "Long-exposure time lapse photography of city highway with dynamic light trails and metropolitan skyline.",
+      "placement": "Public Consultation ('Consulta Pública de Infrações') or Central de Operações (COP NovaSP) section backdrop."
+    },
+    "asphalt_road_marking_texture": {
+      "url": "https://images.pexels.com/photos/35423266/pexels-photo-35423266.jpeg?auto=compress&cs=tinysrgb&dpr=2&h=650&w=940",
+      "description": "High-contrast bright yellow road marking line on textured asphalt surface.",
+      "placement": "Institutional 'Sobre a CET NovaSP' section or banner divider representing safety engineering standards."
+    },
+    "golden_hour_corridor": {
+      "url": "https://images.unsplash.com/flagged/photo-1576201845390-a918c67d8618?crop=entropy&cs=srgb&fm=jpg&ixid=M3w4NjA2MTJ8MHwxfHNlYXJjaHw0fHxzYW8lMjBwYXVsbyUyMGhpZ2h3YXklMjB0cmFmZmljJTIwYWVyaWFsfGVufDB8fHx8MTc5Nzg4MTI2Mnww&ixlib=rb-4.1.0&q=85",
+      "description": "Aerial photography of highway transit corridor in São Paulo during sunset golden hour.",
+      "placement": "Agent panel login & registration modal background / FiveM roleplay immersion banner."
+    }
+  },
+  "core_pages_and_components": {
+    "navigation_header": {
+      "component_path": "src/components/Header.js",
+      "features": [
+        "CET NovaSP official seal with safety yellow chevron badge and 'COMPANHIA DE ENGENHARIA DE TRÁFEGO'",
+        "Desktop navigation links: 'Início', 'Consultar Multa', 'Serviços CET', 'Operações & Radar', 'Hierarquia'",
+        "CTA buttons: 'Consultar Placa' (outline road-white) and 'Acesso Agente' (solid safety yellow with hazard black text)",
+        "Server status indicator: 'SERVIDOR: NOVASP RP • ONLINE • COP ATIVO' with pulsing emerald dot",
+        "Mobile responsive drawer menu"
+      ]
+    },
+    "first_screen_auth_modal": {
+      "component_path": "src/components/AuthModal.js",
+      "description": "Prominent login & registration interface as requested in user choices. Seamlessly togglable between 'Credenciamento de Agente CET' (Cadastro com Nome Completo, RG RP, E-mail, Senha e Matrícula) and 'Acesso Operacional' (Login com RG/Email e Senha).",
+      "fields": ["nome", "rg", "email", "password", "role_badge"],
+      "test_ids": {
+        "modal_container": "auth-modal-container",
+        "tab_login": "auth-tab-login",
+        "tab_register": "auth-tab-register",
+        "input_nome": "auth-input-nome",
+        "input_rg": "auth-input-rg",
+        "input_email": "auth-input-email",
+        "input_password": "auth-input-password",
+        "submit_button": "auth-submit-button"
+      }
+    },
+    "hero_section": {
+      "component_path": "src/components/HeroSection.js",
+      "elements": [
+        "Eyebrow: 'MUNICÍPIO DE NOVASP • DEPARTAMENTO DE TRÂNSITO E MOBILIDADE URBANA'",
+        "H1: 'FISCALIZAÇÃO, SEGURANÇA E ENGENHARIA VIÁRIA'",
+        "Subtitle: 'Garantindo a fluidez nas vias de NovaSP com tecnologia de radar, patrulhamento ostensivo e inteligência operacional para cidadãos e motoristas do RP.'",
+        "Action cluster: 'Consultar Infrações por Placa' (Direct Search Bar with license plate masking ABC-1D23 / ABC-1234) + 'Portal do Agente'",
+        "Telemetry stats badge: '2.480+ Infrações Processadas', '99.4% Radares Ativos', '18 Viaturas em Patrulha'",
+        "Live road marquee ribbon underneath"
+      ]
+    },
+    "public_fine_consultation": {
+      "component_path": "src/components/PublicFineSearch.js",
+      "features": [
+        "Dual-input search: Placa do Veículo (e.g. BRA-2E19) and RG do Proprietário",
+        "Sample quick-search buttons for immediate test/demo (e.g., 'TEST-001', 'NSP-2026', 'GTA-7788')",
+        "Detailed Infraction Card: Código CTB (e.g., 'Art. 218 - Excesso de Velocidade'), Gravidade (Gravíssima / Grave / Média), Pontos na CNH, Valor da Multa (R$), Data e Hora, Local/Avenida, Agente/Radar emissor, Status de Pagamento (Pendente / Pago / Em Recurso)",
+        "Interactive 'Entrar com Recurso' (Appeal) modal: citizen can write justification, provide Discord ID, and upload proof link",
+        "Clear empty and loaded states with high-contrast road-sign badges"
+      ],
+      "test_ids": {
+        "search_input_plate": "public-search-plate-input",
+        "search_input_rg": "public-search-rg-input",
+        "search_button": "public-search-submit-button",
+        "results_container": "public-search-results",
+        "appeal_button": "fine-appeal-button",
+        "appeal_modal": "appeal-submission-modal"
+      }
+    },
+    "agent_operational_panel": {
+      "component_path": "src/components/AgentDashboard.js",
+      "features": [
+        "Agent Greeting with Matrícula & Cargo (e.g. 'Agente Especial 1ª Classe - CET NovaSP')",
+        "Quick Action: 'Talão Eletrônico - Nova Infração' (Formulário completo de aplicação de multa)",
+        "Fields for Multa: Placa do Veículo, Modelo/Cor, Artigo CTB (dropdown com sugestões como 'Direção Perigosa', 'Racha/Drift Ilegal', 'Avanço de Sinal Vermelho', 'Falta de Cinto', 'Excesso de Velocidade > 50%'), Valor (R$), Pontos (3, 4, 5 ou 7), Local da Infração em NovaSP, Observações da Abordagem, Link de Prova / Foto / Clip do FiveM",
+        "Discord Webhook Notification toggle: Dispara automaticamente aviso formatado no canal de multas do Discord da NovaSP",
+        "Fines Management Table: filtros por status (Pendente, Pago, Em Recurso), ordenação por data, cancelamento com justificativa",
+        "Citizen Appeals Review Queue: visualizar recursos enviados por cidadãos e deferir/indeferir com despacho oficial do agente"
+      ],
+      "test_ids": {
+        "dashboard_container": "agent-dashboard-container",
+        "new_fine_button": "agent-new-fine-button",
+        "fine_form_plate": "fine-form-plate-input",
+        "fine_form_ctb": "fine-form-ctb-select",
+        "fine_form_value": "fine-form-value-input",
+        "fine_form_location": "fine-form-location-input",
+        "fine_form_submit": "fine-form-submit-button",
+        "appeals_queue_container": "agent-appeals-queue"
+      }
+    },
+    "admin_management_area": {
+      "component_path": "src/components/AdminPanel.js",
+      "features": [
+        "Admin control bar: Visível apenas para Diretores / Administradores de Trânsito",
+        "Agent Personnel Management: listagem de agentes cadastrados, botões para Promover (Júnior -> Pleno -> Especial -> Supervisor), Rebaixar e Revogar Credencial",
+        "Audit Log: histórico de multas aplicadas e canceladas com carimbo de agente e timestamp",
+        "Discord Webhook Settings: configuração do URL do webhook e teste de disparo com embed estilizado CET (amarelo e preto com brasão NovaSP)"
+      ],
+      "test_ids": {
+        "admin_panel_container": "admin-panel-container",
+        "agent_row": "admin-agent-row",
+        "promote_button": "admin-promote-agent-btn",
+        "webhook_test_button": "admin-webhook-test-btn"
+      }
+    },
+    "institutional_bento_services": {
+      "component_path": "src/components/InstitutionalServices.js",
+      "items": [
+        {
+          "title": "Fiscalização Eletrônica & Radares",
+          "tag": "RADAR 24/7",
+          "desc": "Monitoramento cinético de velocidade nas Marginais e Avenidas centrais de NovaSP com registro instantâneo de placas."
+        },
+        {
+          "title": "Sinalização Viária & Interdições",
+          "tag": "ENGENHARIA",
+          "desc": "Operações de desvio para eventos do servidor, bloqueios de pista e manutenção de semáforos inteligentes."
+        },
+        {
+          "title": "Central de Operações (COP NovaSP)",
+          "tag": "DESPACHO",
+          "desc": "Comunicação via rádio integrada com a Polícia Militar e SAMU para liberação rápida de vias e atendimento a colisões."
+        },
+        {
+          "title": "Talão de Infrações CTB NovaSP",
+          "tag": "JURÍDICO",
+          "desc": "Aplicação legal baseada no Código de Trânsito Brasileiro adaptado para as diretrizes municipais do servidor NovaSP."
+        }
+      ]
+    },
+    "hierarchy_and_career": {
+      "component_path": "src/components/HierarchySection.js",
+      "ranks": [
+        {"level": "01", "name": "Agente Estagiário / Júnior", "uniform": "Uniforme Operacional Amarelo Alta-Visibilidade", "scope": "Apoio em semáforos e autuação de estacionamento proibido."},
+        {"level": "02", "name": "Agente Operacional Pleno", "uniform": "Uniforme Tático com Colete Balístico", "scope": "Fiscalização ostensiva com viatura Spin/Corolla e operação de radar portátil."},
+        {"level": "03", "name": "Supervisor de Tráfego", "uniform": "Uniforme de Comando com Quepe Institucional", "scope": "Coordenação de blitz, desvios viários e julgamento de recursos de multas."},
+        {"level": "04", "name": "Diretor Operacional de Trânsito", "uniform": "Gabinete CET & Comando Geral", "scope": "Gestão geral do efetivo, integração com Discord e homologação de agentes."}
+      ]
+    },
+    "footer_institutional": {
+      "component_path": "src/components/Footer.js",
+      "features": [
+        "Contrast shift: Deep Asphalt Black background with Safety Yellow horizontal lane marking",
+        "Massive display title: 'CET NOVASP • COMPANHIA DE ENGENHARIA DE TRÁFEGO'",
+        "City hall seal attribution: 'Prefeitura Municipal de NovaSP - Gestão de Mobilidade Urbana'",
+        "Roleplay disclaimer: 'Este é um site institucional fictício desenvolvido para o servidor de FiveM GTA RP NovaSP. Não possui vínculo com órgãos governamentais reais.'",
+        "Quick links, Ouvidoria RP and Discord Link"
+      ]
+    }
+  },
+  "motion_and_interactions": {
+    "scroll_engine": "Lenis smooth scroll enabled for high-momentum institutional feel",
+    "framer_motion_rules": [
+      "Staggered entrance for Bento cards: delayChildren 0.1, staggerChildren 0.08",
+      "Hover effect on fine cards: border color shifts from border-asphalt to safety_yellow with slight y-offset -2px",
+      "Hazard stripe subtle drift or animated glow on active status badges",
+      "Modal reveal: spring with damping 25, stiffness 300",
+      "All buttons have active:scale-95 and hover:brightness-110 micro-interactions"
+    ]
+  },
+  "accessibility_and_contrast": {
+    "minimum_contrast_rule": "Text against yellow buttons must be solid #0B0F12 (12.8:1 contrast ratio, WCAG AAA).",
+    "dark_background_text": "Text on asphalt cards must be #F8FAFC or #E2E8F0 for normal text and #94A3B8 for muted labels.",
+    "hover_contrast_rule": "Always explicitly define hover:text-white or hover:text-black on button state changes.",
+    "focus_states": "focus:ring-2 focus:ring-[#FFCC00] focus:ring-offset-2 focus:ring-offset-[#0B0F12]"
+  },
+  "discord_webhook_spec": {
+    "embed_color": 16763904,
+    "title_template": "🚨 [CET NovaSP] Nova Infração Registrada",
+    "description_template": "Infração lavrada pelo Agente **{agente_nome}** (Matrícula: `{agente_rg}`) nas vias públicas de NovaSP.",
+    "fields": [
+      {"name": "🚗 Placa do Veículo", "value": "`{placa}`", "inline": true},
+      {"name": "📜 Artigo CTB", "value": "{artigo}", "inline": true},
+      {"name": "💰 Valor da Multa", "value": "R$ {valor}", "inline": true},
+      {"name": "⚠️ Gravidade & Pontos", "value": "{gravidade} • {pontos} Pontos", "inline": true},
+      {"name": "📍 Local", "value": "{local}", "inline": true},
+      {"name": "⏱️ Data/Hora", "value": "{data_hora}", "inline": true}
+    ]
+  },
+  "instructions_to_main_agent": [
+    "1. Maintain .js / .jsx extensions (not .tsx) as the frontend is configured with React 19 JavaScript.",
+    "2. Commit strictly to the 'Institucional Sério' CET aesthetic: Asphalt black backgrounds (#0B0F12), safety yellow (#FFCC00) accents, chevron patterns, road-sign plates, and clean highway monospace codes.",
+    "3. First Screen / Top Priority: Implement the custom Agent registration & login modal (Nome, RG, Email, Senha, Token/Cargo) with seamless JWT persistence in localStorage.",
+    "4. Public Consultation must be immediately functional with sample mock/database records (e.g. Placas: 'BRA-2E19', 'NSP-2026', 'RPX-9988') and an 'Entrar com Recurso' modal that registers an appeal in the system.",
+    "5. Agent Panel must include: Talão de Multas (form to issue fines with plate, CTB code, value, points, location, evidence), list of fines with status toggles, and citizen appeal review screen.",
+    "6. Admin Area must allow managing agent ranks (promote/demote/remove), viewing all fines, and testing the Discord Webhook notification.",
+    "7. Include all `data-testid` attributes specified in this document for reliable test automation.",
+    "8. Use `sonner` for all notification toasts (fine issued, appeal sent, agent promoted, login success).",
+    "9. Never leave navigation or headers fully transparent over content; use bg-[#0B0F12]/90 backdrop-blur-xl with a crisp border."
+  ],
+  "UNIVERSAL GUIDELINES FOR MAIN AGENT": [
+    "You tend to converge toward generic, 'on distribution' outputs. Avoid this: make creative, distinctive frontends that surprise and delight.",
+    "Dark colors look good when used independently without gradients. DO NOT use dark colors as gradients.",
+    "Don't make generic centered layouts, simplistic gradients, and uniform styling.",
+    "Create depth through layered design elements with z-index hierarchy.",
+    "Use glass-morphism effects with backdrop filters (12-24px blur) only on solid tinted scrims.",
+    "You MUST NOT apply universal transition (e.g. `transition: all`). This breaks transforms. Always add transitions for specific interactive elements.",
+    "You MUST NOT center align the app container (.App { text-align: center; } is prohibited).",
+    "Always use modern button styles like pill-shaped or sharp technical buttons with interaction animations & color relevant to the CET road style.",
+    "NEVER use AI assistant Emoji characters like 🤖🧠💭💡🔮🎯 etc for icons. Use Lucide icons (ShieldAlert, Camera, Car, Radio, FileText, AlertTriangle, CheckCircle2, UserCheck, Gavel).",
+    "Every interaction needs micro-animations - hover states, transitions, and entrance animations. Static = dead.",
+    "Use 2-3x more spacing than feels comfortable. Cramped designs look cheap.",
+    "All interactive and key informational elements MUST include a data-testid attribute."
+  ]
+}
